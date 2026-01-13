@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MS Dhoni – Captain Cool of Indian Cricket</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Roboto',sans-serif;
+  background:#fffbe6; /* soft yellow CSK theme */
+  scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+.navbar{background:#ffcc00;} /* CSK yellow */
+.navbar-toggler{border:none;}
+.navbar-toggler:focus{box-shadow:none;}
+.toggler-icon{
+  width:30px;height:3px;background:#000; /* black toggler bars */
+  display:block;margin:6px 0;transition:0.4s;
+}
+.navbar-toggler.open .top{transform:rotate(45deg) translate(6px,6px);}
+.navbar-toggler.open .middle{opacity:0;}
+.navbar-toggler.open .bottom{transform:rotate(-45deg) translate(6px,-6px);}
+.collapse{transition:0.4s}
+.navbar-brand{color:#000 !important;}
+
+/* HERO */
+#hero{
+  min-height:100vh;
+  background:linear-gradient(to right,#ffcc00,#ff9900); /* yellow-orange gradient */
+  color:#000;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+#hero img{
+  width:200px;height:200px;
+  border-radius:50%;
+  border:5px solid #ff3300; /* vibrant orange border */
+  margin-bottom:15px;
+}
+
+/* SECTIONS */
+section{padding:80px 20px;}
+h2{text-align:center;color:#ff6600;margin-bottom:30px} /* orange headings */
+
+/* ABOUT */
+#about{background:#fff8e1;}
+#about p{max-width:800px;margin:auto;text-align:center}
+
+/* STATS */
+#stats{background:#fffbe6;}
+.stat-card{
+  background:#fff3cc;
+  border:3px solid #ff9900;
+  border-radius:10px;
+  padding:20px;
+}
+.stat-card h4{text-align:center;color:#cc3300;}
+.stat-card ul{list-style:none;padding:0}
+.stat-card li{margin:6px 0}
+.stat-card i{color:#ff6600}
+
+/* RECORDS */
+#records{background:#fff8e1;}
+.record{
+  background:#fff3cc;
+  border-left:6px solid #ff3300;
+  padding:15px;
+  margin-bottom:15px;
+}
+.record i{color:#ff6600;margin-right:8px}
+
+/* GALLERY */
+#gallery img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:10px;
+  border:2px solid #ff9900;
+}
+
+/* NEWS */
+#news{background:#fff8e1;}
+.news{
+  background:#fff3cc;
+  border-radius:10px;
+  padding:15px;
+  margin-bottom:15px;
+}
+
+/* FAN MESSAGE */
+#contact{background:#fffbe6;}
+.fan-box{
+  background:#fff3cc;
+  border:3px solid #ff9900;
+  border-radius:10px;
+  padding:25px;
+  max-width:600px;
+  margin:auto;
+}
+.btn-primary{
+  background:#ff6600;
+  border:none;
+}
+.btn-primary:hover{
+  background:#ff3300;
+}
+
+/* FOOTER */
+footer{
+  background:#ffcc00;
+  color:#000;
+  text-align:center;
+  padding:15px;
+  font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white fw-bold">MSD</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"
+    onclick="this.classList.toggle('open')">
+      <span class="toggler-icon top"></span>
+      <span class="toggler-icon middle"></span>
+      <span class="toggler-icon bottom"></span>
+    </button>
+  </div>
+
+  <div class="collapse bg-black text-center" id="menu">
+    <ul class="navbar-nav py-3">
+      <li><a class="nav-link text-white" href="#hero">Home</a></li>
+      <li><a class="nav-link text-white" href="#about">About</a></li>
+      <li><a class="nav-link text-white" href="#stats">Stats</a></li>
+      <li><a class="nav-link text-white" href="#records">Records</a></li>
+      <li><a class="nav-link text-white" href="#gallery">Gallery</a></li>
+      <li><a class="nav-link text-white" href="#news">News</a></li>
+      <li><a class="nav-link text-white" href="#contact">Fan Messages</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <img src="https://resize.indiatvnews.com/en/resize/newbucket/1080_-/2023/07/msd7-1688674622.jpg" alt="MS Dhoni">
+  <h1>MS Dhoni</h1>
+  <p>Captain Cool of Indian Cricket</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About MS Dhoni</h2>
+<p>
+Mahendra Singh Dhoni, born on July 7, 1981, in Ranchi, India, is one of the most successful captains and wicket-keeper batsmen in cricket history. Known for his calm demeanor, finishing ability, and sharp leadership, Dhoni led India to ICC T20 World Cup (2007), ICC ODI World Cup (2011), and ICC Champions Trophy (2013) victories. He is celebrated as one of the greatest finishers in limited-overs cricket.
+</p>
+</section>
+
+<!-- CAREER STATS -->
+<section id="stats">
+<h2>Career Stats</h2>
+<div class="container">
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="stat-card">
+<h4>⚾️ Tests</h4>
+<ul>
+<li>Matches: 90</li>
+<li>Runs: 4,876</li>
+<li>Average: 38.09</li>
+<li>Centuries: 6</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="stat-card">
+<h4>⚾️ ODIs</h4>
+<ul>
+<li>Matches: 350</li>
+<li>Runs: 10,773</li>
+<li>Average: 50.57</li>
+<li>Centuries: 10</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="stat-card">
+<h4>⚾️ T20Is</h4>
+<ul>
+<li>Matches: 98</li>
+<li>Runs: 1,617</li>
+<li>Average: 37.60</li>
+<li>Centuries: 0</li>
+</ul>
+</div>
+</div>
+
+<!-- IPL STATS -->
+<section id="ipl-stats">
+  <h2>IPL Career Stats (Chennai Super Kings)</h2>
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="stat-card">
+          <h4>🏟 Matches</h4>
+          <ul>
+            <li>Total Matches: 204+</li>
+            <li>Total Innings: 190+</li>
+            <li>Runs Scored: 4,876+</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="stat-card">
+          <h4>🔥 Batting</h4>
+          <ul>
+            <li>Highest Score: 84*</li>
+            <li>Average: 44.0</li>
+            <li>Strike Rate: 137.1</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="stat-card">
+          <h4>🏆 Milestones</h4>
+          <ul>
+            <li>Most Wins as CSK Captain</li>
+            <li>Multiple IPL Titles</li>
+            <li>Legendary Finisher</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+</div>
+</div>
+</section>
+
+<!-- RECORDS -->
+<section id="records">
+<h2>Records & Achievements</h2>
+<div class="container">
+<div class="record"><i class="fas fa-trophy"></i> <strong>ICC World Cups:</strong> Led India to T20 (2007) & ODI (2011) wins.</div>
+<div class="record"><i class="fas fa-trophy"></i> <strong>ICC Champions Trophy:</strong> 2013 Winner.</div>
+<div class="record"><i class="fas fa-trophy"></i> <strong>IPL Titles:</strong> 4 with Chennai Super Kings.</div>
+<div class="record"><i class="fas fa-trophy"></i> <strong>Most Successful Captain:</strong> First captain to win all ICC trophies.</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2>Gallery</h2>
+<div class="container">
+<div class="row g-3">
+<div class="col-md-3"><img src="https://wallpaper-house.com/data/out/9/wallpaper2you_339914.jpg" alt="MS Dhoni"></div>
+<div class="col-md-3"><img src="https://w0.peakpx.com/wallpaper/908/670/HD-wallpaper-dhoni-sports-uniform-cricket-ms-dhoni-mahendra-singh-dhoni-thumbnail.jpg" alt="MS Dhoni"></div>
+<div class="col-md-3"><img src="https://www.sportzcraazy.com/wp-content/uploads/2025/01/Untitled-design-43.jpg" alt="MS Dhoni"></div>
+<div class="col-md-3"><img src="https://media.gettyimages.com/id/1161173063/photo/manchester-england-ms-dhoni-of-india-in-action-batting-during-the-semi-final-match-of-the-icc.jpg?s=612x612&w=gi&k=20&c=g2zhNtHdDiB_IqI6yfz_mgE46cBkfWcNbWwiS7J7gCk=" alt="MS Dhoni"></div>
+</div>
+</div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+<h2>News & Updates</h2>
+<div class="container">
+<div class="news"><h5>🔥 Latest Match</h5><p>Dhoni played a finishing knock for CSK.</p></div>
+<div class="news"><h5>🏆 Record Update</h5><p>Another milestone added to his legendary captaincy record.</p></div>
+</div>
+</section>
+
+<!-- FAN MESSAGE -->
+<section id="contact">
+<h2>Fan Messages</h2>
+<div class="fan-box">
+<form>
+<input class="form-control mb-3" placeholder="Your Name" required>
+<input class="form-control mb-3" type="email" placeholder="Email" required>
+<textarea class="form-control mb-3" rows="4" placeholder="Your Message for Dhoni" required></textarea>
+<button class="btn btn-primary w-100">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>
+© 2025 MS Dhoni Fan Page
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
